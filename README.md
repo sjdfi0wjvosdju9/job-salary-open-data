@@ -1,6 +1,6 @@
 # Public salary ranges from 266 companies (open dataset)
 
-**8,046 job postings that state a pay range**, harvested from the public job boards of 266 companies, normalised to annual USD. Snapshot: **2026-11-16**.
+**8,136 job postings that state a pay range**, harvested from the public job boards of 266 companies, normalised to annual USD. Snapshot: **2026-11-30**.
 
 This repository is the raw data + licence for the dataset published at
 <https://sjdfi0wjvosdju9.github.io/salary-data.html>. It is refreshed weekly from the same pipeline.
@@ -9,31 +9,31 @@ This repository is the raw data + licence for the dataset published at
 
 | File | Rows | Size | What it is |
 | --- | ---: | ---: | --- |
-| `data/salary-ranges-full.csv` | 8,046 | ~1.7 MB | one row per posting that publishes a range |
+| `data/salary-ranges-full.csv` | 8,136 | ~1.7 MB | one row per posting that publishes a range |
 | `data/publication-by-company.csv` | 146 | 4 KB | per-company disclosure rate (same denominator as numerator) |
 | `data/freshness.json` | — | 10 KB | how old the postings are, by board and company |
 | `data/lookup.json` | 152 | 37 KB | per-company medians, ready for a UI |
 
 Columns: `company, ats, title, location, remote, role_family, salary_usd_low, salary_usd_high, salary_usd_mid, posted_at, url, salary_currency, salary_local_low, salary_local_high`.
 
-## Numbers (as of 2026-11-16)
+## Numbers (as of 2026-11-30)
 
 | Metric | Value |
 | --- | ---: |
-| Companies with at least one paid posting | **166** |
-| Postings scanned | 18,644 |
-| Postings that state a salary | **8,046** (43.2%) |
-| Median | **$200,318** |
-| p25 / p75 / p90 | $150,000 / $257,700 / $324,000 |
-| Remote share | 28.7% (remote median $192,740 vs on-site $205,000) |
+| Companies with at least one paid posting | **170** |
+| Postings scanned | 18,408 |
+| Postings that state a salary | **8,136** (44.2%) |
+| Median | **$201,600** |
+| p25 / p75 / p90 | $150,000 / $256,400 / $325,500 |
+| Remote share | 28.9% (remote median $194,000 vs on-site $206,112) |
 
 **Who publishes pay at all** — this is the part most datasets hide:
 
 | Board | Postings | With salary | Rate |
 | --- | ---: | ---: | ---: |
-| greenhouse | 11,383 | 5,079 | **44.6%** |
-| ashby | 5,510 | 2,807 | **50.9%** |
-| lever | 1,682 | 160 | **9.5%** |
+| greenhouse | 11,140 | 5,000 | **44.9%** |
+| ashby | 5,635 | 2,975 | **52.8%** |
+| lever | 1,564 | 161 | **10.3%** |
 | workable | 69 | 0 | **0.0%** |
 
 The same company can be silent on one board and transparent on another, so any average computed without these denominators is biased.
@@ -42,16 +42,16 @@ The same company can be silent on one board and transparent on another, so any a
 
 | Company | Postings with pay | Median |
 | --- | ---: | ---: |
-| anthropic | 570 | $345,000 |
-| openai | 664 | $307,500 |
-| perplexity | 120 | $247,500 |
-| cohere | 86 | $245,731 |
-| baseten | 97 | $245,000 |
-| vercel | 68 | $245,000 |
-| render | 36 | $242,000 |
-| vanta | 48 | $240,500 |
+| anthropic | 542 | $352,500 |
+| openai | 682 | $307,500 |
+| perplexity | 128 | $252,500 |
+| baseten | 104 | $247,500 |
+| vercel | 67 | $245,000 |
+| vanta | 33 | $243,500 |
 | anyscale | 21 | $240,000 |
-| faire | 68 | $232,750 |
+| render | 38 | $239,750 |
+| cohere | 85 | $236,832 |
+| faire | 68 | $234,500 |
 
 ## How to use it
 
